@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+coverage/
+*.log
+*.jsonl
+*.zst
+*.sqlite*
+*.db*
+.env*
+.bb/
+.codex/
+.DS_Store
+Thumbs.db
